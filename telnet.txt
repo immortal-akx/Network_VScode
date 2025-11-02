@@ -1,0 +1,22 @@
+telnet utopia.poly.edu 80
+
+GET /index.html HTTP/1.1
+Host:utopia.poly.edu
+If-modified-since: Fri, 18 May 2025 09:23:24 GMT
+
+
+telnet httpbin.org 80
+
+HEAD / HTTP/1.1
+Host: httpbin.org
+If-modified-since: Sun, 02 Nov 2025 20:15:41 GMT
+
+HEAD / HTTP/1.1
+Host: httpbin.org
+If-Modified-Since: Sat, 01 Jan 2000 00:00:00 GMT
+
+总结：您的操作完全正确！ 虽然在这个特定测试中没有看到 304 响应，
+但这通常是由于测试服务的特性决定的，而不是您的操作问题
+
+
+// 查看 响应报文 的 实体体 内容  →  R17_may_work.md
